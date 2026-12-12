@@ -110,7 +110,7 @@ slides.push(page(`
   <div class="handle" style="top:52px;right:60px;color:#f4efe6">Tailândia</div>
   <div style="position:absolute;left:60px;right:60px;bottom:84px;color:#f4efe6">
     <div class="serif" style="font-size:66px;line-height:1.06">
-      fui num templo na Tailândia e a roupa me ensinou mais sobre <em>elegância</em> do que muito curso de etiqueta
+      Fui num templo na Tailândia e a roupa me ensinou mais sobre <em>elegância</em> do que muito curso de etiqueta
     </div>
   </div>
 `));
@@ -122,9 +122,9 @@ slides.push(page(`
     <div style="flex:1;background:#0c0b0a;color:#f4efe6;padding:50px 64px 0;position:relative">
       <div class="kicker" style="color:#C59A45">antes de entrar</div>
       <div class="serif" style="font-size:54px;line-height:1.2;margin-top:26px">
-        ombro coberto.<br>joelho coberto.<br>nada transparente.<br>legging? <em>depende do templo.</em><br>sapato fica na porta.
+        Ombro coberto.<br>Joelho coberto.<br>Nada transparente.<br>Legging? <em>Depende do templo.</em><br>Sapato fica na porta.
       </div>
-      <div class="serif" style="position:absolute;left:64px;bottom:44px;font-size:30px;font-style:italic;color:rgba(244,239,230,.72)">e sim, vale pros homens também.</div>
+      <div class="serif" style="position:absolute;left:64px;bottom:44px;font-size:30px;font-style:italic;color:rgba(244,239,230,.72)">E sim, vale pros homens também.</div>
     </div>
     <div style="height:300px">${img(3, '50% 60%')}</div>
   </div>
@@ -135,15 +135,15 @@ slides.push(page(`
   <div class="grid">
     <div class="cell" style="background:#f4efe6;padding:56px 46px;display:flex;flex-direction:column">
       <div class="kicker" style="color:#8E2A22">lição 1</div>
-      <div class="serif" style="font-size:74px;line-height:1;margin-top:14px"><em>respeito</em></div>
+      <div class="serif" style="font-size:74px;line-height:1;margin-top:14px"><em>Respeito</em></div>
       <div class="serif" style="font-size:27px;line-height:1.32;margin-top:auto">
-        você não entra no espaço do outro do seu jeito. você entra do jeito que o lugar pede.
+        Você não entra no espaço do outro do seu jeito. Você entra do jeito que o lugar pede.
       </div>
     </div>
     <div class="cell">${img(4)}</div>
     <div class="cell">${img(5)}</div>
     <div class="cell" style="background:#0c0b0a;color:#f4efe6;padding:56px 46px;display:flex;align-items:flex-end">
-      <div class="serif" style="font-size:34px;line-height:1.22">e a sua roupa é a primeira a dizer <em style="color:#C59A45">“eu sei onde estou”.</em></div>
+      <div class="serif" style="font-size:34px;line-height:1.22">E a sua roupa é a primeira a dizer <em style="color:#C59A45">“Eu sei onde estou”.</em></div>
     </div>
   </div>
 `));
@@ -158,8 +158,8 @@ slides.push(page(`
   </div>
   <div style="position:absolute;left:64px;right:64px;bottom:62px">
     <div class="kicker" style="color:#8E2A22">lição 2</div>
-    <div class="serif" style="font-size:52px;line-height:1.05;margin-top:12px">decência não é esconder o corpo. <em>é direcionar a atenção.</em></div>
-    <div class="serif" style="font-size:27px;line-height:1.35;margin-top:20px;color:#3b3631">quando a roupa não grita, o ambiente fala. e lá dentro, todo mundo parecia em paz.</div>
+    <div class="serif" style="font-size:52px;line-height:1.05;margin-top:12px">Decência não é esconder o corpo. <em>É direcionar a atenção.</em></div>
+    <div class="serif" style="font-size:27px;line-height:1.35;margin-top:20px;color:#3b3631">Quando a roupa não grita, o ambiente fala. E lá dentro, todo mundo parecia em paz.</div>
   </div>
 `));
 
@@ -169,9 +169,9 @@ slides.push(page(`
     <div style="height:380px">${img(8, '50% 60%')}</div>
     <div style="flex:1;background:#8E2A22;color:#f4efe6;padding:52px 64px;display:flex;flex-direction:column">
       <div class="kicker" style="color:#E9C98A">lição 3</div>
-      <div class="serif" style="font-size:72px;line-height:1;margin-top:12px"><em>reverência</em></div>
+      <div class="serif" style="font-size:72px;line-height:1;margin-top:12px"><em>Reverência</em></div>
       <div class="serif" style="font-size:29px;line-height:1.34;margin-top:auto">
-        tirar o sapato é deixar a rua do lado de fora. reverência é reconhecer que existe algo maior que você ali, e deixar o corpo dizer isso <em>antes da boca.</em>
+        Tirar o sapato é deixar a rua do lado de fora. Reverência é reconhecer que existe algo maior que você ali, e deixar o corpo dizer isso <em>antes da boca.</em>
       </div>
     </div>
     <div style="height:300px">${img(9, '50% 50%')}</div>
@@ -185,11 +185,11 @@ slides.push(page(`
     <div class="cell">${img(10, '50% 40%')}</div>
     <div class="cell" style="grid-column:1 / 3;background:#f4efe6;padding:50px 64px">
       <div class="kicker" style="color:#8E2A22">lição 4</div>
-      <div class="serif" style="font-size:58px;line-height:1.06;margin-top:14px">sua roupa fala, <em>mesmo quando você fica em silêncio.</em></div>
+      <div class="serif" style="font-size:58px;line-height:1.06;margin-top:14px">Sua roupa fala, <em>mesmo quando você fica em silêncio.</em></div>
       <div style="display:grid;grid-template-columns:auto 1fr;column-gap:18px;row-gap:22px;margin-top:44px;align-items:baseline" class="serif">
-        <span class="kicker" style="font-size:15px;color:#C59A45">ela diz</span><span style="font-size:34px;line-height:1.2">se você está <em>atenta</em> ou distraída.</span>
-        <span></span><span style="font-size:34px;line-height:1.2">se você veio pra ser vista ou pra <em>estar presente.</em></span>
-        <span></span><span style="font-size:34px;line-height:1.2">se você <em>honra o momento</em> ou só passou por ele.</span>
+        <span class="kicker" style="font-size:15px;color:#C59A45">ela diz</span><span style="font-size:34px;line-height:1.2">Se você está <em>atenta</em> ou distraída.</span>
+        <span></span><span style="font-size:34px;line-height:1.2">Se você veio pra ser vista ou pra <em>estar presente.</em></span>
+        <span></span><span style="font-size:34px;line-height:1.2">Se você <em>honra o momento</em> ou só passou por ele.</span>
       </div>
     </div>
   </div>
@@ -201,12 +201,12 @@ slides.push(page(`
   <div style="position:absolute;right:-30px;top:-20px;width:560px;height:740px;opacity:.95">${img(11, '50% 50%')}</div>
   <div style="position:absolute;left:64px;top:120px;transform:rotate(-5deg)">${card('marfim')}</div>
   <div style="position:absolute;left:64px;right:64px;top:760px;color:#f4efe6">
-    <div class="serif" style="font-size:58px;line-height:1.06">toda ocasião tem um código.</div>
-    <div class="serif" style="font-size:32px;line-height:1.3;margin-top:22px;color:rgba(244,239,230,.82)">quem lê o ambiente antes de se vestir não passa vergonha: <em style="color:#C59A45">ganha presença.</em></div>
+    <div class="serif" style="font-size:58px;line-height:1.06">Toda ocasião tem um código.</div>
+    <div class="serif" style="font-size:32px;line-height:1.3;margin-top:22px;color:rgba(244,239,230,.82)">Quem lê o ambiente antes de se vestir não passa vergonha: <em style="color:#C59A45">ganha presença.</em></div>
     <div style="height:1px;background:rgba(244,239,230,.25);margin:44px 0 30px"></div>
     <div style="display:flex;gap:28px;font-size:25px;line-height:1.4;color:#f4efe6">
-      <div style="flex:1"><div class="kicker" style="font-size:14px;color:#C59A45;margin-bottom:8px">salva</div>pra lembrar antes da próxima viagem</div>
-      <div style="flex:1.3"><div class="kicker" style="font-size:14px;color:#C59A45;margin-bottom:8px">me segue</div>pra aprender a usar o poder silencioso da sua imagem</div>
+      <div style="flex:1"><div class="kicker" style="font-size:14px;color:#C59A45;margin-bottom:8px">salva</div>Pra lembrar antes da próxima viagem</div>
+      <div style="flex:1.3"><div class="kicker" style="font-size:14px;color:#C59A45;margin-bottom:8px">me segue</div>Pra aprender a usar o poder silencioso da sua imagem</div>
     </div>
   </div>
   <div class="handle" style="left:64px;bottom:48px;color:rgba(244,239,230,.6)">@mariklering</div>
