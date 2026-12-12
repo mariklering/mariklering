@@ -1,16 +1,14 @@
 # Dump — templo na Tailândia
 
-7 slides 4:5 (1080×1350) em `out/`, legenda em `legenda.txt`.
+Carrossel de 7 imagens 4:5 (1080×1350) em `out/slide-01.png` … `slide-07.png`. Legenda em `legenda.txt`.
+As fotos ficam em `fotos/`; para gerar de novo: `node build.js`.
 
-Para trocar as fotos: salve em `fotos/` como `foto1.jpg` … `foto11.jpg` e rode `node build.js`.
-Slot sem foto aparece como placeholder com a sugestão do que colocar.
-
-| Slide | Fotos |
+| Imagem | Fotos |
 |---|---|
-| 1 capa | 1 |
-| 2 antes de entrar | 2, 3 |
-| 3 lição 1 | 4, 5 |
-| 4 lição 2 (cartelas de cor) | 6 |
-| 5 lição 3 | 8, 9 |
-| 6 lição 4 | 7, 10 |
-| 7 fechamento | 11 |
+| 1 capa | ela-templo-frente |
+| 2 antes de entrar | ele-bracos, clima-bangkok, ela-descalca-sorrindo |
+| 3 lição 1 | ela-biblioteca-perto, casal-escada, corredor, selfie-1 |
+| 4 lição 2 (cartelas de cor) | ela-encostada-bolsa |
+| 5 lição 3 | ela-olhos-fechados |
+| 6 lição 4 | ela-biblioteca, guardiao, chedi-escada |
+| 7 fechamento | selfie-2 |
