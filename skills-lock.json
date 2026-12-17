@@ -1,0 +1,1627 @@
+{
+  "skills": {
+    "8-bit-orbit-video-template": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "5f0df0be970e0b240c74176acf3c08e200105909af90b059b19d0e292b5e4980",
+      "installMode": "copy",
+      "skillPath": "skills/8-bit-orbit-video-template/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "ad-creative": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "1c51c8eb09f06874ae684d423b773235a30349c65ff2c05cc1acace321622adb",
+      "installMode": "copy",
+      "skillPath": "skills/ad-creative/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "after-hours-editorial-template": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "4d6a4117048994396709adb6ff5374c7f2ea518091da89fcf0b3f52b8a08cff3",
+      "installMode": "copy",
+      "skillPath": "skills/after-hours-editorial-template/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "agent-browser": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "06366a2b395f9968b5ccdbd0a3937578bbf94eb8d878a425945618080b749709",
+      "installMode": "copy",
+      "skillPath": "skills/agent-browser/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "ai-music-album": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "17ddfa6f3f0c51f980e3656e98dd92ea883a50600e3124ee3c2c1fd93f7381d7",
+      "installMode": "copy",
+      "skillPath": "skills/ai-music-album/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "algorithmic-art": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "0a5810cecaebb9e99a222fca957bfbc06832e9bf15d395c408d7a7c3d4a64110",
+      "installMode": "copy",
+      "skillPath": "skills/algorithmic-art/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "anidoodle": {
+      "commit": "4c782c89199ed27ab6394b9b1a744eb61e9fc159",
+      "computedHash": "641267ee79f051260602f522a88e6691860c2ab5ad0397b9394c34a4c1064c40",
+      "installMode": "copy",
+      "skillPath": "skills/anidoodle/SKILL.md",
+      "source": "alexgreensh/anidoodle",
+      "sourceType": "github"
+    },
+    "animate": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "03d022d08ee9e1a45df87934f3a6bc6eb4432ae4d9ab9ee801941e10c53699fc",
+      "installMode": "copy",
+      "skillPath": "skills/animate/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "apple-hig": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "cbca0dcc4e8481dc2be14f7891d4978ab6363baee96cd1759cf8f09dc2bd2669",
+      "installMode": "copy",
+      "skillPath": "skills/apple-hig/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "article-magazine": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "ad6a2a5433ba9a6d988c8a0693f35f0b605e0329b89b51798df8562d8eb6f2ce",
+      "installMode": "copy",
+      "skillPath": "skills/article-magazine/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "artifacts-builder": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "26330656d3ccbe032d2aa8cb652810ba7b977ec9480abce241ab90f67e9e96b5",
+      "installMode": "copy",
+      "skillPath": "skills/artifacts-builder/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "brainstorming": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "1cc9bff0983e6af43bdb4c39dc56d46eb3d2dd7783077169b0d447546447aa10",
+      "installMode": "copy",
+      "skillPath": "skills/brainstorming/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "brand-extract": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "6e66832541f01e07cb1c1d445178df10725a0c6a9f76c97dc6dcd680a095017d",
+      "installMode": "copy",
+      "skillPath": "skills/brand-extract/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "brand-guidelines": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "1ca7d1c151b826459f9fe407ba0eaf7551c0ab990e2b14a72ebf84c1c40082cb",
+      "installMode": "copy",
+      "skillPath": "skills/brand-guidelines/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "brandkit": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "48477218b3dfba75295d60882766012d03ba7842f4d64dee4a66e2bfc9239bdf",
+      "installMode": "copy",
+      "skillPath": "skills/brandkit/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "canvas-design": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "6bf5644c1d72797a5b6b9e74119f52c1f606b095a8a4a117c866bc8c0e4b2bef",
+      "installMode": "copy",
+      "skillPath": "skills/canvas-design/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "card-twitter": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "f42575f5d932296e8eec7d0bc968100cddaa6d621ce981d18cf9957f369a5b58",
+      "installMode": "copy",
+      "skillPath": "skills/card-twitter/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "card-xiaohongshu": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "eaf195db5e2b64351475804223102e4fdb93d3f4680b50ac2505e756dc9c4723",
+      "installMode": "copy",
+      "skillPath": "skills/card-xiaohongshu/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "chat-motion-overlay": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "56b0a6297dfb1e0d7abd767f4386a2396d2e9d7e0ab36f3e98e3c6067a30738d",
+      "installMode": "copy",
+      "skillPath": "skills/chat-motion-overlay/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "color-expert": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "9c99e523c69d7b0c37aa965976cbe507f34fc0f25ae27d12a1373f82655c3190",
+      "installMode": "copy",
+      "skillPath": "skills/color-expert/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "competitive-ads-extractor": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "2496c76d98c266c30a758736ec1a9d8e7cde5ef19d5687bc05bd385473eb1ee6",
+      "installMode": "copy",
+      "skillPath": "skills/competitive-ads-extractor/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "copywriting": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "68ded0c912593c3078a98a14151b26a6fa204f116cfc8872a008fbae2237d2e2",
+      "installMode": "copy",
+      "skillPath": "skills/copywriting/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "creative-director": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "9081bea9ac66fc901fd3d345acf4a1ed947e3938046956ce7a7c3af32b225e95",
+      "installMode": "copy",
+      "skillPath": "skills/creative-director/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "d3-visualization": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "92e61261e75bb7fb2a9e54fd7fcff183ad9275ecc0b7dd45022841648ffdbeea",
+      "installMode": "copy",
+      "skillPath": "skills/d3-visualization/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "data-report": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "ef9fc2e56182e3bbd0344849f1f437f982aeeb05fb68dba0e6e776dde8ad9c26",
+      "installMode": "copy",
+      "skillPath": "skills/data-report/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "deck-guizang-editorial": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "06870e9006399e065e6af2d6303867564c88e881c6eee7a50e27929900d545d2",
+      "installMode": "copy",
+      "skillPath": "skills/deck-guizang-editorial/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "deck-open-slide-canvas": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "335c9426ccc8576fc61c6a660c5b4f39c07a19c11de12de0094fa09027380116",
+      "installMode": "copy",
+      "skillPath": "skills/deck-open-slide-canvas/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "deck-swiss-international": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "6d37ce9b384d71b12c1869c72fea4026f1801e9eb55304ae5da1f72d833be0ab",
+      "installMode": "copy",
+      "skillPath": "skills/deck-swiss-international/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "design-brief": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "4cb207bff8d3fc1fc6b339e2b055a61a49eb9b3472b474fba47df29433cecd44",
+      "installMode": "copy",
+      "skillPath": "skills/design-brief/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "design-consultation": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "28de06d2dd54b4d08acb037ec64493bdff7ffd3588c1e736ccd99e9aba5d95a6",
+      "installMode": "copy",
+      "skillPath": "skills/design-consultation/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "design-md": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "2d2d6f3ab325ea39da88a2efe0499ae75aa4b8c6b6780bf5c173ae107207c608",
+      "installMode": "copy",
+      "skillPath": "skills/design-md/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "design-review": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "841f54aca747219ea861cb4bf90b3b0c6b4ea55314a9c6bd2ea674614046b525",
+      "installMode": "copy",
+      "skillPath": "skills/design-review/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "design-taste-frontend": {
+      "commit": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
+      "computedHash": "b10eab0a9684cd09cf34c31ef04a3bf530a5f4404422f9c520d42372d670c7fc",
+      "skillPath": "skills/taste-skill/SKILL.md",
+      "source": "Leonxlnx/taste-skill",
+      "sourceType": "github"
+    },
+    "design-taste-frontend-v1": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "e4226497cf5f7bbbb58810f15fce69d8264420ef22cf71e732788f30aa19e228",
+      "installMode": "copy",
+      "skillPath": "skills/taste-skill-v1/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "digits-fintech-swiss-template": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "2d4e57c7e142df64a644dbb11037cfabfbb31a0339413060137998a6f1552d5d",
+      "installMode": "copy",
+      "skillPath": "skills/digits-fintech-swiss-template/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "doc": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "5f584e97a3167c8aee00af33559028b7c8dff234629fdc95654c917968f7f7d8",
+      "installMode": "copy",
+      "skillPath": "skills/doc/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "doc-kami-parchment": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "9f2816c1dbd825023c2237a2138334891096b6898d6669fb6a1d0704a6bf624b",
+      "installMode": "copy",
+      "skillPath": "skills/doc-kami-parchment/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "docx": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "bd5a0285f061299ea5e8e017e4ad46300f10451090d417148e46fb8e0940567a",
+      "installMode": "copy",
+      "skillPath": "skills/docx/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "domain-name-brainstormer": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "ba1c2c98c6a322de88fc66e47636caafd5dbf0be5289ce048cac3901ba511507",
+      "installMode": "copy",
+      "skillPath": "skills/domain-name-brainstormer/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "ecommerce-image-workflow": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "8ab4aa2627e9d1d781fe4ed2134f7197b40443197b2bcf7630bb310505a1df49",
+      "installMode": "copy",
+      "skillPath": "skills/ecommerce-image-workflow/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "editorial-burgundy-principles-template": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "e711ccee3cc794ae333dd9903e765c56529ea3c92b2bfa6276bfaac9f9a7d827",
+      "installMode": "copy",
+      "skillPath": "skills/editorial-burgundy-principles-template/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "emil-design-eng": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "a908cbcea3904c02ffb63902d2d189fc5aa9ee01180bcf0e650ad3f526a78497",
+      "installMode": "copy",
+      "skillPath": "skills/emil-design-eng/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "emilkowalski-motion": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "3a78f9b66dd9e95a592e24000185dff1c15ea5e1ae512e5f14ac3c76d3469d68",
+      "installMode": "copy",
+      "skillPath": "skills/emilkowalski-motion/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "enhance-prompt": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "19f941902780730fe3d0692655fd877b041929018c8e07f64af2366cf537747f",
+      "installMode": "copy",
+      "skillPath": "skills/enhance-prompt/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "export-download-debugging": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "b1da58f060a1f03f29f030c76c1f6d31da5185306f86b8569c462bc3340c1009",
+      "installMode": "copy",
+      "skillPath": "skills/export-download-debugging/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "fal-3d": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "511f62db252467bb7733dbe8f49440eb2b6058fdc848d7fa5e0b249195de17b2",
+      "installMode": "copy",
+      "skillPath": "skills/fal-3d/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "fal-generate": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "dd3aa34e5aec5ae87632359056df23788729b6b8ae54a37954591ea715fb068e",
+      "installMode": "copy",
+      "skillPath": "skills/fal-generate/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "fal-image-edit": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "35e171e9ee2c624a8f2bf6652fc8bcf9498ef2ab671c7e8f69923916cc84d5d6",
+      "installMode": "copy",
+      "skillPath": "skills/fal-image-edit/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "fal-kling-o3": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "18cf07f03f1e7160640ddc749d044f360cd276226009b95f2a5f7c593361d6c4",
+      "installMode": "copy",
+      "skillPath": "skills/fal-kling-o3/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "fal-lip-sync": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "c9e8287fdb25f3389ce93d14f224683c51f9fee8af2cf4358dbc459bbbe40a93",
+      "installMode": "copy",
+      "skillPath": "skills/fal-lip-sync/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "fal-realtime": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "4ac5933eb5576799c8f7aa02bbd8dd1c15067de7869bbdfcadef46533282a3e7",
+      "installMode": "copy",
+      "skillPath": "skills/fal-realtime/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "fal-restore": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "aac24af5436b81eee868bdc2b64f8615edd2846d3acce313c09e0225799e5a63",
+      "installMode": "copy",
+      "skillPath": "skills/fal-restore/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "fal-train": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "fc058933bff30ffdc9dcf4e1ece991f399ec87f51b427bb612f88bd447d61d3a",
+      "installMode": "copy",
+      "skillPath": "skills/fal-train/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "fal-tryon": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "d4d0104d0c968e2a6baa015cf5663e3a06e0610d2d66a011f18284b11941405d",
+      "installMode": "copy",
+      "skillPath": "skills/fal-tryon/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "fal-upscale": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "6ad7465eb6bcf0b0bb08f9bf5babf2e10d9c166b99ca525ed33092f011a5692b",
+      "installMode": "copy",
+      "skillPath": "skills/fal-upscale/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "fal-video-edit": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "c61894e26fd595bb8eb04c2923a92e1115016524820e5207343c192e81279121",
+      "installMode": "copy",
+      "skillPath": "skills/fal-video-edit/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "fal-vision": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "cd07b3930e314d938c08cdd67f1779afa54b8c79faf9ed6a2a5f9ec5126062ae",
+      "installMode": "copy",
+      "skillPath": "skills/fal-vision/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "faq-page": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "e41cbe88e3ffa347e5f5211e30e3c4846f4927ab7252cc1518422d3d0c8b72d1",
+      "installMode": "copy",
+      "skillPath": "skills/faq-page/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "field-notes-editorial-template": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "833000c599bd16280587295f570d445cf7378b0abe81803b7587b85525cbab8e",
+      "installMode": "copy",
+      "skillPath": "skills/field-notes-editorial-template/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "figma": {
+      "commit": "cd263e28451580e8850ac0a37f6dbca98d51c0b9",
+      "computedHash": "8b33ef0be9ae3900b94dc6ad05b592bb8be200b1ca2b70ae74b615945f4419b2",
+      "installMode": "copy",
+      "skillPath": "skills/figma/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "figma-code-connect-components": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "830d61818ea4820f7f251418e8ce23fd9603cb3e0b3f0e452454d565f08f2353",
+      "installMode": "copy",
+      "skillPath": "skills/figma-code-connect-components/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "figma-create-design-system-rules": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "e7bdcc5d6925b26169c862c29af7a607ff474203e22953b5d0a91317e17a0f3d",
+      "installMode": "copy",
+      "skillPath": "skills/figma-create-design-system-rules/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "figma-create-new-file": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "503ea1b6669470a87a5cc1d7742903efd626e69a7c98393e37c2b11802e8b936",
+      "installMode": "copy",
+      "skillPath": "skills/figma-create-new-file/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "figma-generate-design": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "f54190fc6f6815eca744a7b443358632d94083ebf7fa9afae258711981b3c7df",
+      "installMode": "copy",
+      "skillPath": "skills/figma-generate-design/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "figma-generate-library": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "e9cac31a1b3f44cdca269ab6032df87675e13bd86b13faece3d0dd4110ab474f",
+      "installMode": "copy",
+      "skillPath": "skills/figma-generate-library/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "figma-implement-design": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "23ae2bd4faa72dd612f1914cd1af22bd50bf4cda5fd13c70df4a0a1c47f099b3",
+      "installMode": "copy",
+      "skillPath": "skills/figma-implement-design/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "figma-use": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "a907c457fcd62b5ae263a7f2b0d51ea39950a1e1f204b1c7bd90b0f43de7dc15",
+      "installMode": "copy",
+      "skillPath": "skills/figma-use/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "flutter-animating-apps": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "4e5469132f5ef471879dc55836d8111db5256ec2a31b0caf5f2453993d4b7309",
+      "installMode": "copy",
+      "skillPath": "skills/flutter-animating-apps/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "frame-data-chart-nyt": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "a9f2770ad82db4869135a3dd3f26e8fc1f6ef10b35026859fa7f438150cf5672",
+      "installMode": "copy",
+      "skillPath": "skills/frame-data-chart-nyt/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "frame-flowchart-sticky": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "d33cf186e5ff37453d48aaca91bcc891c7b35a921c097bb98af7c0e67e7ce7c2",
+      "installMode": "copy",
+      "skillPath": "skills/frame-flowchart-sticky/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "frame-glitch-title": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "a385723e64e7cd5ada4af12d98be078638d89d6c3b2b55c2409175ab869ca94b",
+      "installMode": "copy",
+      "skillPath": "skills/frame-glitch-title/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "frame-light-leak-cinema": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "4eab5b51e9c93f18226ee42c08ad91d9b721b1c528c724342b621b1183f47169",
+      "installMode": "copy",
+      "skillPath": "skills/frame-light-leak-cinema/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "frame-liquid-bg-hero": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "5274bf4cf8db87aa6c0597ebeedc3b25f170d5f72817c75cfe4c64adb92cc11a",
+      "installMode": "copy",
+      "skillPath": "skills/frame-liquid-bg-hero/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "frame-logo-outro": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "044227de7bc1c17984327feb815b7600f7892e4da3b9bcd2a4d5b70c33358658",
+      "installMode": "copy",
+      "skillPath": "skills/frame-logo-outro/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "frame-macos-notification": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "7c1d95773f4cd76bed7b5cbd26e219d4db709656132013b0fb8a3c8d9e555d25",
+      "installMode": "copy",
+      "skillPath": "skills/frame-macos-notification/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "frontend-design": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "710aba8e87cc6f77fdc672c82d26c54c01e4332305d56f17ca3d27bdf627438c",
+      "installMode": "copy",
+      "skillPath": "skills/frontend-design/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "frontend-dev": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "69aab7ba419a5d5c3979bb9be0f1817d2dcee340a7e55a1fa3e71c717b1cbf5e",
+      "installMode": "copy",
+      "skillPath": "skills/frontend-dev/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "frontend-skill": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "5e34f7fbb98c9a354e60675d6db8d166fd1b6d6d729188c67a3cf657722b0519",
+      "installMode": "copy",
+      "skillPath": "skills/frontend-skill/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "frontend-slides": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "1307d6c556876ec915bfe32c066efe8b31d9412a297eeeae8fbf055abee6e065",
+      "installMode": "copy",
+      "skillPath": "skills/frontend-slides/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "full-output-enforcement": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "d47ff63c59b06a6eb5c9afbbc01950ab03a048ac632e5b853458300ac9cce2dd",
+      "installMode": "copy",
+      "skillPath": "skills/output-skill/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "full-page-screenshot": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "9bb86fa0f5d248a075138f80d84b618db475f38835a496d43a5180fa9316d797",
+      "installMode": "copy",
+      "skillPath": "skills/full-page-screenshot/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "gif-sticker-maker": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "aa3184ca4ef2f29621d39e45d1e9f47f84ac460698d222cc662d0c122152372e",
+      "installMode": "copy",
+      "skillPath": "skills/gif-sticker-maker/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "gpt-taste": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "1e910a0a6aefdd163243f3bd98e5e050b2a73fb7bf158df512865b0c24b7eafd",
+      "installMode": "copy",
+      "skillPath": "skills/gpt-tasteskill/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "gsap-core": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "73e642952b8cf40df4bacabb7daa630b8196130cd85d1e50bb47d71c119bc6ce",
+      "installMode": "copy",
+      "skillPath": "skills/gsap-core/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "gsap-frameworks": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "b7c825f7b96649413732ccd8cbb252a3cf8148b82ac3bdbb0c32f02d2dabb691",
+      "installMode": "copy",
+      "skillPath": "skills/gsap-frameworks/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "gsap-performance": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "1c637d8e75f9abc089b37528d3b1f9001f51c4d84329e440de62f285850b8d2c",
+      "installMode": "copy",
+      "skillPath": "skills/gsap-performance/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "gsap-plugins": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "699f366a2a491985959426d1e7c2e2fde13a7d95032a7cc6da1580c864be4bcb",
+      "installMode": "copy",
+      "skillPath": "skills/gsap-plugins/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "gsap-react": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "4f20800e678869f23123749c60f9d925ef35918195b70600474726ce4c18a421",
+      "installMode": "copy",
+      "skillPath": "skills/gsap-react/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "gsap-scrolltrigger": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "c48f335d9e991cf21a2795a9bf2e79e2d2b86420067a550a2ca6fe857f618d10",
+      "installMode": "copy",
+      "skillPath": "skills/gsap-scrolltrigger/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "gsap-timeline": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "ffe38e32be1e4d931c06a087de386502f4d08c9ffdf6a05ec6623097e8b01d5b",
+      "installMode": "copy",
+      "skillPath": "skills/gsap-timeline/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "gsap-utils": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "ac53a1d492f146e749c351bbf1cdc6234ae4626a9bdbe8d524201926ecc60b17",
+      "installMode": "copy",
+      "skillPath": "skills/gsap-utils/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "hallmark": {
+      "commit": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
+      "computedHash": "e5d4ee5cf0af2dcc81a23ef49b587fbfd71236ff9f9df9da12d3bf347e26e572",
+      "skillPath": "skills/hallmark/SKILL.md",
+      "source": "nutlope/hallmark",
+      "sourceType": "github"
+    },
+    "hand-drawn-diagrams": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "9be6d22b69204a09ad9b0b5b233b75c70b4a34ae4b29db724d25d82f1e4280cc",
+      "installMode": "copy",
+      "skillPath": "skills/hand-drawn-diagrams/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "hatch-pet": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "6414ee817ec7153e1cc9b35a9d86d630f9532855e036375aafb3d9daf7d15991",
+      "installMode": "copy",
+      "skillPath": "skills/hatch-pet/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "high-end-visual-design": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "5219c002d73d5ee1c90af896bcbc2e1c5ab43b110623d25f68121901e48c0d25",
+      "installMode": "copy",
+      "skillPath": "skills/soft-skill/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "html-ppt-retro-quarterly-review": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "b2382d6017c74404edd3fcad8e8f93f01a1acee5d307a8b366a8f1a0a5e4d457",
+      "installMode": "copy",
+      "skillPath": "skills/html-ppt-retro-quarterly-review/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "huashu-art-motion": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "289e4835f1fb767bccb52d1abc9f9f3891112ab32d47fd2c4ad53deef82faa64",
+      "installMode": "copy",
+      "skillPath": "skills/huashu-art-motion/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "hyperframes": {
+      "commit": "cd263e28451580e8850ac0a37f6dbca98d51c0b9",
+      "computedHash": "2358304d7592998c98c87e3d38bd6c0eeb95acfc0b26f69b31bd72b90ca0890f",
+      "installMode": "copy",
+      "skillPath": "skills/hyperframes/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "hyperframes-cli": {
+      "commit": "cd263e28451580e8850ac0a37f6dbca98d51c0b9",
+      "computedHash": "c0beb8312f9203e3a6959b75f741d0c447525e31766e62a76f361a2a0db38ac3",
+      "installMode": "copy",
+      "skillPath": "skills/hyperframes-cli/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "hyperframes-registry": {
+      "commit": "cd263e28451580e8850ac0a37f6dbca98d51c0b9",
+      "computedHash": "cfcf1f25e3591f334dc98e237daf135c89d68f06c1994a18a621fca5cee1c392",
+      "installMode": "copy",
+      "skillPath": "skills/hyperframes-registry/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "image-enhancer": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "46e725201803bad6f18592407aeb78ffe741aaf32c555ba50aaffd82cca1b733",
+      "installMode": "copy",
+      "skillPath": "skills/image-enhancer/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "image-to-code": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "38e0ff6ee190ac379d4fc0e040a4579842dfcaa03c43b6d6ddc4bc58dec8e5af",
+      "installMode": "copy",
+      "skillPath": "skills/image-to-code-skill/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "imagegen": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "143b1201883aa94639548e8637d0e2adc80a7b92723150bc0bb617370ff49ff9",
+      "installMode": "copy",
+      "skillPath": "skills/imagegen/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "imagegen-frontend-mobile": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "64a078041fc74b3ff8d7e37d5b17aec0ed165e83ad2f2e1977294723859ffaa7",
+      "installMode": "copy",
+      "skillPath": "skills/imagegen-frontend-mobile/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "imagegen-frontend-web": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "104879db391f8a90de620887d8745e6e087416110f9ac92cb471244590558226",
+      "installMode": "copy",
+      "skillPath": "skills/imagegen-frontend-web/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "imagen": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "5f8a8b2a030936a6026f68f4c551423f446268852dc39e2d249ff6d6e5efa8d1",
+      "installMode": "copy",
+      "skillPath": "skills/imagen/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "impeccable-design-polish": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "e80cc146eccfabdf2b046479d50658b3b3c5daf60935489c523fa0e060015209",
+      "installMode": "copy",
+      "skillPath": "skills/impeccable-design-polish/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "industrial-brutalist-ui": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "5db13b9ef60890f0bf4d61f70ca04e65022b6ac6dcf0050aff70176bbb6052ae",
+      "installMode": "copy",
+      "skillPath": "skills/brutalist-skill/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "library-curator": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "5198b91459a8dddf85f1e7771385bd11ea2528342f6d1acaa10a278993c0b552",
+      "installMode": "copy",
+      "skillPath": "skills/library-curator/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "login-flow": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "80a73f15ac14dbea126ac20b53618ec8edca2a1954d51f8a5fa608c175fd68ab",
+      "installMode": "copy",
+      "skillPath": "skills/login-flow/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "marketing-psychology": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "8d47a957928eae83896815120ba6da23dc4e7e8f1d4853e402656f53314281e4",
+      "installMode": "copy",
+      "skillPath": "skills/marketing-psychology/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "media-use": {
+      "commit": "cd263e28451580e8850ac0a37f6dbca98d51c0b9",
+      "computedHash": "a04f23ccee0ae06d2dc06c9895e2d2f181feee3ffda024869d56908d326a3ddb",
+      "installMode": "copy",
+      "skillPath": "skills/media-use/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "minimalist-ui": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "f7990fdc9338dcd13b7037f9a6897dc0ad2e8162487f1aa189dcc1c3fe381a6f",
+      "installMode": "copy",
+      "skillPath": "skills/minimalist-skill/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "minimax-docx": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "158695f517e2142685ddb6d83f97764bef1cd3b32e8431a3e63f625aaa9df8c6",
+      "installMode": "copy",
+      "skillPath": "skills/minimax-docx/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "minimax-pdf": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "5f11e761acae5d75eaa9fcf08033f572a7218110f91ef7df31672f4fe4041044",
+      "installMode": "copy",
+      "skillPath": "skills/minimax-pdf/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "mockup-device-3d": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "98aed1f8a9629886b2f33762c3140d38d699103450c0a3c241aeae69682ed9e0",
+      "installMode": "copy",
+      "skillPath": "skills/mockup-device-3d/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "motion-design": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "f4baaba720a686dabd532a12e833e52c2168dd490ef1ea527865789bc83c0ccc",
+      "installMode": "copy",
+      "skillPath": "skills/motion-design/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "motion-lab": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "fc148e6036f9a95de517a2dcd6cd82217d9e7a40b5c213feff958f55bea3aa8f",
+      "installMode": "copy",
+      "skillPath": "skills/motion-lab/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "nanobanana-ppt": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "7a7dff9ad96315317d68e2bc549c749004c247e8383c59de99bf4369a557b4e6",
+      "installMode": "copy",
+      "skillPath": "skills/nanobanana-ppt/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "od-next-media-inputs": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "2df37b0cbb310d717ea6f3e04b65351d105a57aea24e5a5b5c5441f84e10081a",
+      "installMode": "copy",
+      "skillPath": "skills/od-next-media-inputs/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "oil-motion": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "697376efdf9cff4841321eaea8a8f970ea366734b2360f1ac2732a997a2f69bd",
+      "installMode": "copy",
+      "skillPath": "skills/oil-motion/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "openscreen-capture": {
+      "commit": "211cfab73c777d37fb39f1400e1170b10bd1cb71",
+      "computedHash": "9b15d9cbd7b5aef42a5b5c374d6782917814463d5438b444d148d0b9a9dad144",
+      "installMode": "copy",
+      "skillPath": "plugin/skills/openscreen-capture/SKILL.md",
+      "source": "getopenscreen/openscreen",
+      "sourceType": "github"
+    },
+    "openscreen-deliver": {
+      "commit": "211cfab73c777d37fb39f1400e1170b10bd1cb71",
+      "computedHash": "d63be9fd45e2622cc040e5635b179a77784f5d5948b2b15d7892d8672f110ddd",
+      "installMode": "copy",
+      "skillPath": "plugin/skills/openscreen-deliver/SKILL.md",
+      "source": "getopenscreen/openscreen",
+      "sourceType": "github"
+    },
+    "openscreen-demo": {
+      "commit": "211cfab73c777d37fb39f1400e1170b10bd1cb71",
+      "computedHash": "330e7d7cb43a8bc2cf7fa17e5ecb1ccff75edffc1edb673a25191b380b797df9",
+      "installMode": "copy",
+      "skillPath": "plugin/skills/openscreen-demo/SKILL.md",
+      "source": "getopenscreen/openscreen",
+      "sourceType": "github"
+    },
+    "openscreen-design": {
+      "commit": "211cfab73c777d37fb39f1400e1170b10bd1cb71",
+      "computedHash": "1313c43c66528322735228ed81bac4539118252b204380bc6ba49697e8bc60f5",
+      "installMode": "copy",
+      "skillPath": "design/SKILL.md",
+      "source": "getopenscreen/openscreen",
+      "sourceType": "github"
+    },
+    "openscreen-effects": {
+      "commit": "211cfab73c777d37fb39f1400e1170b10bd1cb71",
+      "computedHash": "1d73ea4190bb44bf9332cb199f7743319b83422a93e5e406d1fc5a44c52317d3",
+      "installMode": "copy",
+      "skillPath": "plugin/skills/openscreen-effects/SKILL.md",
+      "source": "getopenscreen/openscreen",
+      "sourceType": "github"
+    },
+    "openscreen-motion": {
+      "commit": "211cfab73c777d37fb39f1400e1170b10bd1cb71",
+      "computedHash": "98530e4fbb3e5ad9bbc15a2ef480562e7eb9615085ec7054a9cd76871076294a",
+      "installMode": "copy",
+      "skillPath": "plugin/skills/openscreen-motion/SKILL.md",
+      "source": "getopenscreen/openscreen",
+      "sourceType": "github"
+    },
+    "openscreen-review": {
+      "commit": "211cfab73c777d37fb39f1400e1170b10bd1cb71",
+      "computedHash": "f359a138a8753b91537a75dcbc1f3ba0c66775929005bfafcd1d901708582c4c",
+      "installMode": "copy",
+      "skillPath": "plugin/skills/openscreen-review/SKILL.md",
+      "source": "getopenscreen/openscreen",
+      "sourceType": "github"
+    },
+    "openscreen-sound": {
+      "commit": "211cfab73c777d37fb39f1400e1170b10bd1cb71",
+      "computedHash": "f402748c8ad5b64ea56ac773d1a3c0c6d72a9e5ded3beeb3124679bdba534584",
+      "installMode": "copy",
+      "skillPath": "plugin/skills/openscreen-sound/SKILL.md",
+      "source": "getopenscreen/openscreen",
+      "sourceType": "github"
+    },
+    "paywall-upgrade-cro": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "1d25a82d3045bf7b6cf9f0179875a94fe6071eb32eb16c4a1f6699787ad84707",
+      "installMode": "copy",
+      "skillPath": "skills/paywall-upgrade-cro/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "pdf": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "35f233412b7d31db9383192d406dff1ef02a1ba62681d5040d721f70595b8eee",
+      "installMode": "copy",
+      "skillPath": "skills/pdf/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "pixelbin-media": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "8a793be9193a56b622cc6c9d2b93519d59c5d70e0dda1175a71033315aedabfa",
+      "installMode": "copy",
+      "skillPath": "skills/pixelbin-media/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "plan-design-review": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "3a98e87e46520c0d068fe79fd9feb78a00656dcc83f540c9eccc8b06c55bd679",
+      "installMode": "copy",
+      "skillPath": "skills/plan-design-review/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "platform-design": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "9d8c1a38843e09ddc9c2710f521eeb8848d526f031d80b451e1c96486ab2e074",
+      "installMode": "copy",
+      "skillPath": "skills/platform-design/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "poster-hero": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "0e0a9f287f4f27d4d0f3911af11af2e4167fe15ae4a5370208f8343d815a6b73",
+      "installMode": "copy",
+      "skillPath": "skills/poster-hero/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "ppt-keynote": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "1b069da26c65be46ad04388013932ea315ab3b707add3b44e3763be90c8e443f",
+      "installMode": "copy",
+      "skillPath": "skills/ppt-keynote/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "pptx": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "f6bf438b47f96c0d6d72502b8e9081d976455c032a43ed8d9febf5578d9267b5",
+      "installMode": "copy",
+      "skillPath": "skills/pptx/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "pptx-generator": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "9befcbfd3e3381e040bc35765afb521190bd8cfba1ad9f4d67e746130ef0cc29",
+      "installMode": "copy",
+      "skillPath": "skills/pptx-generator/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "pptx-html-fidelity-audit": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "e97de666e4f039cc2be5337bfb6fc0ee29de7a42d0de094e899473712b49d537",
+      "installMode": "copy",
+      "skillPath": "skills/pptx-html-fidelity-audit/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "pr-feedback-quality-gate": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "a48876e9ff310e476a805bbff2196d036465c0f0e6317989d007dba81ac47bf7",
+      "installMode": "copy",
+      "skillPath": "skills/pr-feedback-quality-gate/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "redesign-existing-projects": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "d2f1f88d1411438c6ed1f494fc811450f477d1ceeb488cdb55bc75519f9ea846",
+      "installMode": "copy",
+      "skillPath": "skills/redesign-skill/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "reference-design-contract": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "b2f055aa177d45aaa0f9c355a6af019dc53eeb460b57a6433cd671c7d05abc14",
+      "installMode": "copy",
+      "skillPath": "skills/reference-design-contract/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "release-notes-one-pager": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "b6b7edd9503f9f85eb26b178c656d65a4be9ac02192f30bcf9b3a22d4da99e61",
+      "installMode": "copy",
+      "skillPath": "skills/release-notes-one-pager/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "remotion": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "2b5e8a07e4ba68eba756ddf2d58f29a908a2f1be8b62e076fc2a892d759f265a",
+      "installMode": "copy",
+      "skillPath": "skills/remotion/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "remotion-best-practices": {
+      "commit": "a2db304c3b5d13747b43e92d8fc1f5238819fa54",
+      "computedHash": "d6231de7eef0d0fd9546100f2bb9a7229bac971b04194ce2728c2231b4e14766",
+      "installMode": "copy",
+      "skillPath": "packages/skills/skills/remotion-best-practices/SKILL.md",
+      "source": "remotion-dev/remotion",
+      "sourceType": "github"
+    },
+    "remotion-captions": {
+      "commit": "a2db304c3b5d13747b43e92d8fc1f5238819fa54",
+      "computedHash": "7478c64b1fc95648197006c59691a2cabb9913f7304f7cced3ac6f119cf6e8dd",
+      "installMode": "copy",
+      "skillPath": "packages/skills/skills/remotion-captions/SKILL.md",
+      "source": "remotion-dev/remotion",
+      "sourceType": "github"
+    },
+    "remotion-create": {
+      "commit": "a2db304c3b5d13747b43e92d8fc1f5238819fa54",
+      "computedHash": "c0176dc5f581d8e2be542246e260e9af76b39c6cfcb8fc52a42ec0b3f1c302dd",
+      "installMode": "copy",
+      "skillPath": "packages/skills/skills/remotion-create/SKILL.md",
+      "source": "remotion-dev/remotion",
+      "sourceType": "github"
+    },
+    "remotion-docs": {
+      "commit": "a2db304c3b5d13747b43e92d8fc1f5238819fa54",
+      "computedHash": "04fbee5624542b0c34d2a6918234fb277e9ec7ab52256acd925925cd2535091b",
+      "installMode": "copy",
+      "skillPath": "packages/skills/skills/remotion-docs/SKILL.md",
+      "source": "remotion-dev/remotion",
+      "sourceType": "github"
+    },
+    "remotion-elements": {
+      "commit": "a2db304c3b5d13747b43e92d8fc1f5238819fa54",
+      "computedHash": "2bfd7acc5c90602b269e89e4944f3a8cdff4455776ad48c86023912b614eed60",
+      "installMode": "copy",
+      "skillPath": "packages/skills/skills/remotion-elements/SKILL.md",
+      "source": "remotion-dev/remotion",
+      "sourceType": "github"
+    },
+    "remotion-interactivity": {
+      "commit": "a2db304c3b5d13747b43e92d8fc1f5238819fa54",
+      "computedHash": "a3dd66a28e8e2340d5d6cfd203a8e6fbe15e911a0dcacf02393c3a03fba09f64",
+      "installMode": "copy",
+      "skillPath": "packages/skills/skills/remotion-interactivity/SKILL.md",
+      "source": "remotion-dev/remotion",
+      "sourceType": "github"
+    },
+    "remotion-license": {
+      "commit": "a2db304c3b5d13747b43e92d8fc1f5238819fa54",
+      "computedHash": "b23ce4551e2f97da0742d41682509c56285e4b636266d9d01d6a5d46401bd2de",
+      "installMode": "copy",
+      "skillPath": "packages/skills/skills/remotion-license/SKILL.md",
+      "source": "remotion-dev/remotion",
+      "sourceType": "github"
+    },
+    "remotion-maps": {
+      "commit": "a2db304c3b5d13747b43e92d8fc1f5238819fa54",
+      "computedHash": "07c4f432a36521b7c52c797dc34ba4ecab801addb25a838661e4e5059038549a",
+      "installMode": "copy",
+      "skillPath": "packages/skills/skills/remotion-maps/SKILL.md",
+      "source": "remotion-dev/remotion",
+      "sourceType": "github"
+    },
+    "remotion-markup": {
+      "commit": "a2db304c3b5d13747b43e92d8fc1f5238819fa54",
+      "computedHash": "ef5da7b7824aa0319f4e38d5e19e373e4e70166691deafc7e9524d7233de9f51",
+      "installMode": "copy",
+      "skillPath": "packages/skills/skills/remotion-markup/SKILL.md",
+      "source": "remotion-dev/remotion",
+      "sourceType": "github"
+    },
+    "remotion-multimedia": {
+      "commit": "a2db304c3b5d13747b43e92d8fc1f5238819fa54",
+      "computedHash": "13ac62b5805a89d5518f82a512a9fe314cd174f712070dff4904d04f1b727e49",
+      "installMode": "copy",
+      "skillPath": "packages/skills/skills/remotion-multimedia/SKILL.md",
+      "source": "remotion-dev/remotion",
+      "sourceType": "github"
+    },
+    "remotion-render": {
+      "commit": "a2db304c3b5d13747b43e92d8fc1f5238819fa54",
+      "computedHash": "51ff2f25bc9c6436055a69d3d0e99b35dfd9600e01245be7e099681aac10c49f",
+      "installMode": "copy",
+      "skillPath": "packages/skills/skills/remotion-render/SKILL.md",
+      "source": "remotion-dev/remotion",
+      "sourceType": "github"
+    },
+    "remotion-saas": {
+      "commit": "a2db304c3b5d13747b43e92d8fc1f5238819fa54",
+      "computedHash": "4a7448c487940c4293de5cc19d8444501235f4e683285456ef3394cfb48305d0",
+      "installMode": "copy",
+      "skillPath": "packages/skills/skills/remotion-saas/SKILL.md",
+      "source": "remotion-dev/remotion",
+      "sourceType": "github"
+    },
+    "remotion-studio": {
+      "commit": "a2db304c3b5d13747b43e92d8fc1f5238819fa54",
+      "computedHash": "ca5b71082ac9911caeb092f0ed1b7864962b64222cfeae98eee1966f7d7baae5",
+      "installMode": "copy",
+      "skillPath": "packages/skills/skills/remotion-studio/SKILL.md",
+      "source": "remotion-dev/remotion",
+      "sourceType": "github"
+    },
+    "remotion-to-hyperframes": {
+      "commit": "cd263e28451580e8850ac0a37f6dbca98d51c0b9",
+      "computedHash": "ea21b96d1a9a033f89585f2c4d01506f35aab91768e49c9c6b704a6eee972777",
+      "installMode": "copy",
+      "skillPath": "skills/remotion-to-hyperframes/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "remotion-upgrade": {
+      "commit": "a2db304c3b5d13747b43e92d8fc1f5238819fa54",
+      "computedHash": "a194b462d7322fcc1d8ff05ce479535368b204b66686cee4988bd389633f5e32",
+      "installMode": "copy",
+      "skillPath": "packages/skills/skills/remotion-upgrade/SKILL.md",
+      "source": "remotion-dev/remotion",
+      "sourceType": "github"
+    },
+    "replicate": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "7fa2480c8ea010c7a79e19f2ab38ea00b6582220e1ffa71d0cfc17fb71dd8be0",
+      "installMode": "copy",
+      "skillPath": "skills/replicate/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "research-decision-room": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "cf06e4bea7e04a814225304ba599fe89411cd86dfb6814be691c11e3ff2d2347",
+      "installMode": "copy",
+      "skillPath": "skills/research-decision-room/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "resume-modern": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "2987558664a0be4f34949ae6e06d6fb12dbcd993795f82c909555dba4406df80",
+      "installMode": "copy",
+      "skillPath": "skills/resume-modern/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "reverse-any-video": {
+      "commit": "cd263e28451580e8850ac0a37f6dbca98d51c0b9",
+      "computedHash": "7caabe833b4754547172f08c37654a237212b8fa91852f68c722c8c9aee4914b",
+      "installMode": "copy",
+      "skillPath": "skills/reverse-any-video/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "review-animations": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "80473c93759b6a0372a785a6d9305bdf424b92d1cfdab25dd685fa51d73bc0c3",
+      "installMode": "copy",
+      "skillPath": "skills/review-animations/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "screenshot": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "37aaa7954b65e7accfeb1fc3af974c6adbf1c5be44c3fe5c14505b5c2ed4532b",
+      "installMode": "copy",
+      "skillPath": "skills/screenshot/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "screenshots-marketing": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "db30a5bca74974dc8866c23cf25cf3908e2c1f1761a9389c2a7343df5e8066f2",
+      "installMode": "copy",
+      "skillPath": "skills/screenshots-marketing/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "shadcn-ui": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "16e03463ad7d5b50cfbadf10e2d3f5a61c1bd6e7978ee9d51fa0397c37c2048f",
+      "installMode": "copy",
+      "skillPath": "skills/shadcn-ui/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "shader-dev": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "db8afb999d3b9df1fde3d4ae0617343ef41dcf516b8fb852786f870d70a382d2",
+      "installMode": "copy",
+      "skillPath": "skills/shader-dev/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "slack-gif-creator": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "82e49c402802d72fc232cccaa540d6eb35f6f1f958adfc4d3de5e049197cbdad",
+      "installMode": "copy",
+      "skillPath": "skills/slack-gif-creator/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "slides": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "d102b4d494656de9058df09158ec2fd5f4f194b4d1cca304f677d2b2e256e7d5",
+      "installMode": "copy",
+      "skillPath": "skills/slides/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "slideshow": {
+      "commit": "cd263e28451580e8850ac0a37f6dbca98d51c0b9",
+      "computedHash": "b0c3701a36602b39c169cbcbde5918e8c0f5dcadf93535d55f0578deb445f24d",
+      "installMode": "copy",
+      "skillPath": "skills/slideshow/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "social-reddit-card": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "e746aa49741744356e9ddcc231aa1d99cf087a45acd7ab588401c8aaa91ba83a",
+      "installMode": "copy",
+      "skillPath": "skills/social-reddit-card/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "social-spotify-card": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "6f2b57ca97a2692bb097bf2fca1ef8b8d3a1a14d190a0e96242870ee0faeac93",
+      "installMode": "copy",
+      "skillPath": "skills/social-spotify-card/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "social-x-post-card": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "7f85d01d18e4b6e236a07d99286bceb478636b27d2cb530f0db3a54332c3f098",
+      "installMode": "copy",
+      "skillPath": "skills/social-x-post-card/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "sora": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "d63c4ed328d7ac885a94806f9daf56679c8fdf3e566d215ea331be20abf01ac9",
+      "installMode": "copy",
+      "skillPath": "skills/sora/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "speech": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "e58594aaefb92eb0dba01502224049e3fc43b28d0731a9e71d9bd7b766b6c3d8",
+      "installMode": "copy",
+      "skillPath": "skills/speech/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "stitch-design-taste": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "abd17f7a3f58ecf0b6af4103c5a3821ce5f944b66652f22506a4ce8cc47b0299",
+      "installMode": "copy",
+      "skillPath": "skills/stitch-skill/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "stitch-loop": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "a0ed6b91262d6f7ea9064afc5dc8899c07ab484669149d64d42c78e5cffef246",
+      "installMode": "copy",
+      "skillPath": "skills/stitch-loop/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "style-sampling": {
+      "commit": "cd263e28451580e8850ac0a37f6dbca98d51c0b9",
+      "computedHash": "363a54cf4d4dc30dc50864405f97267b9d3460fcdf34638149b244d3157f928c",
+      "installMode": "copy",
+      "skillPath": "skills/style-sampling/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "swiftui-design": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "d6566ff699051a41d407c365bb99a763db9980933cb9e5fc97aa9bebc78fd641",
+      "installMode": "copy",
+      "skillPath": "skills/swiftui-design/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "swiss-creative-mode-template": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "5cfd2985c31959b28e6f4c7a035f1f41e2b30cac82da585e18ed823a2a06937f",
+      "installMode": "copy",
+      "skillPath": "skills/swiss-creative-mode-template/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "swiss-user-research-video-template": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "23c20bf2938c123702f4d3af6d21a3c27ccf13424b133243296e22ec82629de4",
+      "installMode": "copy",
+      "skillPath": "skills/swiss-user-research-video-template/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "theme-factory": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "e5380cfc83aa2915787af7f546a28ab9ac671327a9d45d72b037a4182308a650",
+      "installMode": "copy",
+      "skillPath": "skills/theme-factory/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "threejs": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "84701fc2ccc6ff78ad9fdf8a094ec35e5cf932855a7eaf7af4784cfeba32c924",
+      "installMode": "copy",
+      "skillPath": "skills/threejs/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "ui-animation": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "e717e4eaa11f4ec0df7564081fa984ba19c337fd2e11d8b886d91d08838374f4",
+      "installMode": "copy",
+      "skillPath": "skills/ui-animation/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "ui-skills": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "d14d213709f87ae01ac610c0c057560b522d74935391e8dd53adb0db59630d70",
+      "installMode": "copy",
+      "skillPath": "skills/ui-skills/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "ui-ux-pro-max": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "e8b2725836dc2cfd09068ef915c3329dc53730d6702fe06f614324ccf4abefae",
+      "installMode": "copy",
+      "skillPath": "skills/ui-ux-pro-max/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "unslop": {
+      "commit": "896748a3220f50b16070b065941d9abba9e9b4f3",
+      "computedHash": "304629915f4c8a94e67a467c3b4d2bfe25d092de900a08441aacf0737b7db604",
+      "installMode": "copy",
+      "skillPath": "skills/unslop/SKILL.md",
+      "source": "heydamir/unslop",
+      "sourceType": "github"
+    },
+    "venice-audio-music": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "c9b4e3b15a5e1efa45381de799381446aa05dc7d44fe46429da2050c42c6384f",
+      "installMode": "copy",
+      "skillPath": "skills/venice-audio-music/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "venice-audio-speech": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "143b1281ab5135007528dc92d91158e4a84919efdecbaf86a92bab4a86daecfc",
+      "installMode": "copy",
+      "skillPath": "skills/venice-audio-speech/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "venice-image-edit": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "aa896dcb9946128bd77d305fd0fe6e989a462b48c95d884db7de657d9fe0f2e2",
+      "installMode": "copy",
+      "skillPath": "skills/venice-image-edit/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "venice-image-generate": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "b7a558c4ded60ca65033447a783e9063d72d18002592fbbf3179ca621f745c87",
+      "installMode": "copy",
+      "skillPath": "skills/venice-image-generate/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "venice-video": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "f68af1e1f9bee60d6873c756548974fd87fb4acdfb5447a61fe60475ea25f2da",
+      "installMode": "copy",
+      "skillPath": "skills/venice-video/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "vfx-text-cursor": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "e70d9cc0d8b26582b7760c6a8a48b5f9432ce62c3499a08ccef9c576c38bafcb",
+      "installMode": "copy",
+      "skillPath": "skills/vfx-text-cursor/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "video-downloader": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "0b30b63b1fd2a67704c68fe3ad10ec70fd990647512648ed2e57c4d95f34038d",
+      "installMode": "copy",
+      "skillPath": "skills/video-downloader/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "video-hyperframes": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "8a19145d4068baa4078cbccd093569b08da923cb43a65a352fad80ac56b9835c",
+      "installMode": "copy",
+      "skillPath": "skills/video-hyperframes/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "web-artifacts-builder": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "b6cc1202185e41f49bba48ea85c0126787f305677e6eeda5971283bb3c4747f5",
+      "installMode": "copy",
+      "skillPath": "skills/web-artifacts-builder/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "web-clone": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "9b8cb60c82b1fb39964eaf8fbee99bdfb598f5ea700004dc120030c5af429a22",
+      "installMode": "copy",
+      "skillPath": "skills/web-clone/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "web-design-guidelines": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "e86a29816d8a599ba394837e694be0f5e7b604ae3a166a1c7ff1d2f65b03f4bf",
+      "installMode": "copy",
+      "skillPath": "skills/web-design-guidelines/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "weread-year-in-review-video-template": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "b6d24e9b3cfcd78d34078f310de0abfa6a1f833776cb7c66e18785f005d37cb0",
+      "installMode": "copy",
+      "skillPath": "skills/weread-year-in-review-video-template/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "wpds": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "1060d52d6bcb88131795b831ddde0336bd886be36e28ede0bb4f2e82e3c0efde",
+      "installMode": "copy",
+      "skillPath": "skills/wpds/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "writing-guidelines": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "2f6ddbf95059f1ee0a9b74266eabbd7f2f84556da07090c80bbec996c66d5fc8",
+      "installMode": "copy",
+      "skillPath": "skills/writing-guidelines/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    },
+    "youtube-clipper": {
+      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+      "computedHash": "d4bacd28a121559d2f68fb275a004f194cdfab95a2101cb8da186db8bd635b63",
+      "installMode": "copy",
+      "skillPath": "skills/youtube-clipper/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
